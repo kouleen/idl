@@ -1,4 +1,5 @@
 white_path:
+  - /api/address/get
   - /api/webhook/update
   - /api/user/login
   - /api/user/sendSmsMessage
