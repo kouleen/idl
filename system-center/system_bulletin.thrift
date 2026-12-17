@@ -18,6 +18,7 @@ struct SystemBulletinRequest {
     11: optional i64 createTime
     12: optional i64 updateTime
 
+    253: list<i64> userIdList
     254: list<i64> idList
     255: optional base_query.BaseQueryRequest params
 }
