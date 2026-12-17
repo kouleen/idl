@@ -240,6 +240,9 @@ servers:
       - path: /api/system/deleteSystemBulletin
         method: DeleteSystemBulletin
         http_method: POST
+      - path: /api/system/sendSystemBulletin
+        method: SendSystemBulletin
+        http_method: POST
       - path: /api/system/querySystemEducationPage
         method: QuerySystemEducationPage
         http_method: GET
