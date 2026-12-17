@@ -134,6 +134,8 @@ service SystemService {
     bool UpdateSystemBulletin(1: system_bulletin.SystemBulletinRequest systemBulletinRequest)
     // 删除系统公告
     bool DeleteSystemBulletin(1: system_bulletin.SystemBulletinRequest systemBulletinRequest)
+    // 发送系统公告
+    bool SendSystemBulletin(1: system_bulletin.SystemBulletinRequest systemBulletinRequest)
     /******************************************************公告*************************************************************/
     /******************************************************文案*************************************************************/
     // 分页查询系统文案
