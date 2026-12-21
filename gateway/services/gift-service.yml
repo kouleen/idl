@@ -1,8 +1,0 @@
-servers:
-  gift:
-    service_name: gift.service.rpc   # etcd 注册的服务名
-    idl_path: gift-center/gift.thrift
-    routes:
-      - path: /api/gift/queryGiftHeaderPage
-        method: QueryGiftHeaderPage
-        http_method: GET

@@ -1,8 +1,0 @@
-servers:
-  guild:
-    service_name: guild.service.rpc   # etcd 注册的服务名
-    idl_path: guild-center/guild.thrift
-    routes:
-      - path: /api/guild/queryGuildHeaderPage
-        method: QueryGuildHeaderPage
-        http_method: GET
