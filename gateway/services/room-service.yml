@@ -1,0 +1,26 @@
+servers:
+  room:
+    service_name: room.service.rpc   # etcd 注册的服务名
+    idl_path: room-center/room.thrift
+    routes:
+      - path: /api/room/queryRoomHeaderPage
+        method: QueryRoomHeaderPage
+        http_method: GET
+      - path: /api/room/queryRoomHeaderList
+        method: QueryRoomHeaderList
+        http_method: GET
+      - path: /api/room/queryRoomHeader
+        method: QueryRoomHeader
+        http_method: GET
+      - path: /api/room/createRoomHeader
+        method: CreateRoomHeader
+        http_method: POST
+      - path: /api/room/updateRoomHeader
+        method: UpdateRoomHeader
+        http_method: POST
+      - path: /api/room/commitRoomHeader
+        method: CommitRoomHeader
+        http_method: POST
+      - path: /api/room/deleteRoomHeader
+        method: DeleteRoomHeader
+        http_method: POST
