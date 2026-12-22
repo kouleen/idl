@@ -47,7 +47,7 @@ servers:
         http_method: GET
       - path: /api/system/cleanCacheSystemInterface
         method: CleanCacheSystemInterface
-        http_method: GET
+        http_method: POST
       - path: /api/system/querySystemInterface
         method: QuerySystemInterface
         http_method: GET
