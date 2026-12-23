@@ -22,3 +22,5 @@ const string GUILD_FLOW_REVIEW_QUEUE = "guild.flow.review.queue"
 const string GIFT_FLOW_REVIEW_QUEUE = "gift.flow.review.queue"
 
 const string STREAM_REVIEW_QUEUE = "stream.flow.review.queue"
+
+const string CONTENT_REVIEW_QUEUE = "content.flow.review.queue"
