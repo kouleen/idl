@@ -9,6 +9,13 @@ struct GiftEffectRequest {
     2: optional i64 size
     3: optional i64 id
     4: optional i64 giftId                              // 礼物id
+    5: optional i8 effectType                           // 1小特效 2全屏 3连击 4暴击
+    6: string effectUrl                                 // 特效资源url
+    7: optional i32 duration                            // 动画时长，毫秒
+    8: optional i8 comboEnabled                         // 是否支持连击
+    9: optional i32 comboMax                            // 最大连击数，0不限
+    10: optional i32 priority                           // 特效优先级
+    11: optional i8 status                              // 状态 0禁用 1启用
     12: string remark                                   // 备注
     13: optional i8 isDelete                            // 删除标识 1：删除 0：未删除
     14: optional i64 createdBy                          // 创建人
@@ -23,6 +30,13 @@ struct GiftEffectRequest {
 struct GiftEffectResponse {
     3: i64 id
     4: i64 giftId                                       // 礼物id
+    5: optional i8 effectType                           // 1小特效 2全屏 3连击 4暴击
+    6: string effectUrl                                 // 特效资源url
+    7: optional i32 duration                            // 动画时长，毫秒
+    8: optional i8 comboEnabled                         // 是否支持连击
+    9: optional i32 comboMax                            // 最大连击数，0不限
+    10: optional i32 priority                           // 特效优先级
+    11: optional i8 status                              // 状态 0禁用 1启用
     12: string remark                                   // 备注
     13: optional i8 isDelete                            // 删除标识 1：删除 0：未删除
     14: i64 createdBy                                   // 创建人
