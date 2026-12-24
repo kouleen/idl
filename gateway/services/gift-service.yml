@@ -15,6 +15,9 @@ servers:
       - path: /api/gift/updateGiftHeader
         method: UpdateGiftHeader
         http_method: POST
+      - path: /api/gift/commitGiftHeader
+        method: CommitGiftHeader
+        http_method: POST
       - path: /api/gift/deleteGiftHeader
         method: DeleteGiftHeader
         http_method: POST
