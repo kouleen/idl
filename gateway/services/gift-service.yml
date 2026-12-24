@@ -22,6 +22,9 @@ servers:
       - path: /api/gift/queryGiftCategoryPage
         method: QueryGiftCategoryPage
         http_method: GET
+      - path: /api/gift/queryGiftCategoryList
+        method: QueryGiftCategoryList
+        http_method: GET
       - path: /api/gift/queryGiftCategory
         method: QueryGiftCategory
         http_method: GET
