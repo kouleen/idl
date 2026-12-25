@@ -19,6 +19,8 @@ service GiftService {
     bool CommitGiftHeader(1: gift_header.GiftHeaderRequest req)
     // 修改礼物列表
     bool UpdateGiftHeader(1: gift_header.GiftHeaderRequest req)
+    // 修改礼物状态
+    bool UpdateGiftHeaderStatus(1: gift_header.GiftHeaderRequest req)
     // 删除礼物列表
     bool DeleteGiftHeader(1: gift_header.GiftHeaderRequest req)
 
