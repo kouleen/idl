@@ -14,6 +14,8 @@ struct GuildApplyRequest {
     6: optional i64 userId                              // 用户ID
     7: optional i8 applyType                            // 加入类型
     9: optional i8 status                               // 审核状态
+    10: string flowNo                                   // 流程单号
+    11: optional i8 workflowStatus                      // 流程状态
     13: string remark                                   // 备注
     14: optional i8 isDelete                            // 删除标识 1：删除 0：未删除
     15: optional i64 createdBy                          // 创建人
@@ -32,6 +34,8 @@ struct GuildApplyResponse {
     6: i64 userId                                       // 用户ID
     7: optional i8 applyType                            // 加入类型
     8: optional i8 status                               // 审核状态
+    10: string flowNo                                   // 流程单号
+    11: optional i8 workflowStatus                      // 流程状态
     13: string remark                                   // 备注
     14: optional i8 isDelete                            // 删除标识 1：删除 0：未删除
     15: i64 createdBy                                   // 创建人

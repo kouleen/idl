@@ -51,3 +51,25 @@ servers:
       - path: /api/guild/deleteGuildChange
         method: DeleteGuildChange
         http_method: POST
+
+      - path: /api/guild/queryGuildApplyPage
+        method: QueryGuildApplyPage
+        http_method: GET
+      - path: /api/guild/queryGuildApply
+        method: QueryGuildApply
+        http_method: GET
+      - path: /api/guild/createGuildApply
+        method: CreateGuildApply
+        http_method: POST
+      - path: /api/guild/updateGuildApply
+        method: UpdateGuildApply
+        http_method: POST
+      - path: /api/guild/commitGuildApply
+        method: CommitGuildApply
+        http_method: POST
+      - path: /api/guild/reviewGuildApply
+        method: ReviewGuildApply
+        http_method: POST
+      - path: /api/guild/deleteGuildApply
+        method: DeleteGuildApply
+        http_method: POST

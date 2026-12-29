@@ -51,6 +51,10 @@ service GuildService {
     bool CreateGuildApply(1: guild_apply.GuildApplyRequest req)
     // 修改公会人员申请
     bool UpdateGuildApply(1: guild_apply.GuildApplyRequest req)
+    // 提交公会人员申请
+    bool CommitGuildApply(1: guild_apply.GuildApplyRequest req)
+    // 审核人员申请
+    bool ReviewGuildApply(1: guild_apply.GuildApplyRequest req)
     // 删除公会人员申请
     bool DeleteGuildApply(1: guild_apply.GuildApplyRequest req)
 }
