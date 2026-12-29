@@ -5,6 +5,7 @@ namespace py guild
 include "guild_header.thrift"
 include "guild_member.thrift"
 include "guild_change.thrift"
+include "guild_apply.thrift"
 
 service GuildService {
     // 分页查询公会列表
@@ -41,4 +42,15 @@ service GuildService {
     bool UpdateGuildChange(1: guild_change.GuildChangeRequest req)
     // 删除公会变更
     bool DeleteGuildChange(1: guild_change.GuildChangeRequest req)
+
+    // 分页查询公会人员申请
+    guild_apply.GuildApplyPageResponse QueryGuildApplyPage(1: guild_apply.GuildApplyRequest req)
+    list<guild_apply.GuildApplyResponse> QueryGuildApplyList(1: guild_apply.GuildApplyRequest req)
+    guild_apply.GuildApplyResponse QueryGuildApply(1: guild_apply.GuildApplyRequest req)
+    // 创建公会人员申请
+    bool CreateGuildApply(1: guild_apply.GuildApplyRequest req)
+    // 修改公会人员申请
+    bool UpdateGuildApply(1: guild_apply.GuildApplyRequest req)
+    // 删除公会人员申请
+    bool DeleteGuildApply(1: guild_apply.GuildApplyRequest req)
 }
