@@ -7,6 +7,9 @@ include "user_header.thrift"
 include "user_register.thrift"
 include "user_position.thrift"
 include "user_identity.thrift"
+include "user_anchor.thrift"
+include "user_real_auth.thrift"
+include "user_anchor_apply.thrift"
 
 service UserService {
     // 发送图形验证码
@@ -63,4 +66,40 @@ service UserService {
     bool UpdateUserIdentity(1: user_identity.UserIdentityRequest req)
     // 删除用户证件信息
     bool DeleteUserIdentity(1: user_identity.UserIdentityRequest req)
+
+    // 分页查询用户实名信息列表
+    user_real_auth.UserRealAuthPageResponse QueryUserRealAuthPage(1: user_real_auth.UserRealAuthRequest req)
+    list<user_real_auth.UserRealAuthResponse> QueryUserRealAuthList(1: user_real_auth.UserRealAuthRequest req)
+    user_real_auth.UserRealAuthResponse QueryUserRealAuth(1: user_real_auth.UserRealAuthRequest req)
+    // 创建用户实名信息
+    bool CreateUserRealAuth(1: user_real_auth.UserRealAuthRequest req)
+    // 修改用户实名信息
+    bool UpdateUserRealAuth(1: user_real_auth.UserRealAuthRequest req)
+    // 删除用户实名信息
+    bool DeleteUserRealAuth(1: user_real_auth.UserRealAuthRequest req)
+
+    // 分页查询主播列表
+    user_anchor.UserAnchorPageResponse QueryUserAnchorPage(1: user_anchor.UserAnchorRequest req)
+    list<user_anchor.UserAnchorResponse> QueryUserAnchorList(1: user_anchor.UserAnchorRequest req)
+    user_anchor.UserAnchorResponse QueryUserAnchor(1: user_anchor.UserAnchorRequest req)
+    // 创建主播信息
+    bool CreateUserAnchor(1: user_anchor.UserAnchorRequest req)
+    // 修改主播信息
+    bool UpdateUserAnchor(1: user_anchor.UserAnchorRequest req)
+    // 删除主播信息
+    bool DeleteUserAnchor(1: user_anchor.UserAnchorRequest req)
+
+    // 分页查询主播申请列表
+    user_anchor_apply.UserAnchorApplyPageResponse QueryUserAnchorApplyPage(1: user_anchor_apply.UserAnchorApplyRequest req)
+    list<user_anchor_apply.UserAnchorApplyResponse> QueryUserAnchorApplyList(1: user_anchor_apply.UserAnchorApplyRequest req)
+    user_anchor_apply.UserAnchorApplyResponse QueryUserAnchorApply(1: user_anchor_apply.UserAnchorApplyRequest req)
+    // 创建主播申请信息
+    bool CreateUserAnchorApply(1: user_anchor_apply.UserAnchorApplyRequest req)
+    // 修改主播申请信息
+    bool UpdateUserAnchorApply(1: user_anchor_apply.UserAnchorApplyRequest req)
+    // 提交主播申请信息
+    bool CommitUserAnchorApply(1: user_anchor_apply.UserAnchorApplyRequest req)
+    // 删除主播申请信息
+    bool DeleteUserAnchorApply(1: user_anchor_apply.UserAnchorApplyRequest req)
+
 }

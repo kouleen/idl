@@ -73,3 +73,19 @@ servers:
       - path: /api/guild/deleteGuildApply
         method: DeleteGuildApply
         http_method: POST
+
+      - path: /api/guild/queryGuildRoomPage
+        method: QueryGuildRoomPage
+        http_method: GET
+      - path: /api/guild/queryGuildRoom
+        method: QueryGuildRoom
+        http_method: GET
+      - path: /api/guild/createGuildRoom
+        method: CreateGuildRoom
+        http_method: POST
+      - path: /api/guild/updateGuildRoom
+        method: UpdateGGuildRoom
+        http_method: POST
+      - path: /api/guild/deleteGuildRoom
+        method: DeleteGuildRoom
+        http_method: POST

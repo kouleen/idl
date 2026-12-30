@@ -18,9 +18,31 @@ servers:
       - path: /api/room/updateRoomHeader
         method: UpdateRoomHeader
         http_method: POST
+      - path: /api/room/updateRoomHeaderStatus
+        method: UpdateRoomHeaderStatus
+        http_method: POST
       - path: /api/room/commitRoomHeader
         method: CommitRoomHeader
         http_method: POST
       - path: /api/room/deleteRoomHeader
         method: DeleteRoomHeader
+        http_method: POST
+
+      - path: /api/room/QueryRoomUserPage
+        method: queryRoomUserPage
+        http_method: GET
+      - path: /api/room/QueryRoomUserList
+        method: QueryRoomUserList
+        http_method: GET
+      - path: /api/room/queryRoomUser
+        method: QueryRoomUser
+        http_method: GET
+      - path: /api/room/createRoomUser
+        method: CreateRoomUser
+        http_method: POST
+      - path: /api/room/updateRoomUser
+        method: UpdateRoomUser
+        http_method: POST
+      - path: /api/room/deleteRoomUser
+        method: DeleteRoomUser
         http_method: POST

@@ -6,6 +6,7 @@ include "guild_header.thrift"
 include "guild_member.thrift"
 include "guild_change.thrift"
 include "guild_apply.thrift"
+include "guild_room.thrift"
 
 service GuildService {
     // 分页查询公会列表
@@ -43,7 +44,7 @@ service GuildService {
     // 删除公会变更
     bool DeleteGuildChange(1: guild_change.GuildChangeRequest req)
 
-    // 分页查询公会人员申请
+    // 分页查询公会人员申请列表
     guild_apply.GuildApplyPageResponse QueryGuildApplyPage(1: guild_apply.GuildApplyRequest req)
     list<guild_apply.GuildApplyResponse> QueryGuildApplyList(1: guild_apply.GuildApplyRequest req)
     guild_apply.GuildApplyResponse QueryGuildApply(1: guild_apply.GuildApplyRequest req)
@@ -57,4 +58,15 @@ service GuildService {
     bool ReviewGuildApply(1: guild_apply.GuildApplyRequest req)
     // 删除公会人员申请
     bool DeleteGuildApply(1: guild_apply.GuildApplyRequest req)
+
+    // 分页查询公会房间列表
+    guild_room.GuildRoomPageResponse QueryGuildRoomPage(1: guild_room.GuildRoomRequest req)
+    list<guild_room.GuildRoomResponse> QueryGuildRoomList(1: guild_room.GuildRoomRequest req)
+    guild_room.GuildRoomResponse QueryGuildRoom(1: guild_room.GuildRoomRequest req)
+    // 创建公会房间信息
+    bool CreateGuildRoom(1: guild_room.GuildRoomRequest req)
+    // 修改公会房间信息
+    bool UpdateGuildRoom(1: guild_room.GuildRoomRequest req)
+    // 删除公会房间信息
+    bool DeleteGuildRoom(1: guild_room.GuildRoomRequest req)
 }
