@@ -29,10 +29,10 @@ struct RoomUserResponse {
     6: optional i8 userType                             // 用户类型
     12: string remark                                   // 备注
     13: optional i8 isDelete                            // 删除标识 1：删除 0：未删除
-    14: optional i64 createdBy                          // 创建人
-    15: optional i64 updatedBy                          // 修改人
-    16: optional i64 createTime                         // 创建时间
-    17: optional i64 updateTime                         // 修改时间
+    14: i64 createdBy                          // 创建人
+    15: i64 updatedBy                          // 修改人
+    16: i64 createTime                         // 创建时间
+    17: i64 updateTime                         // 修改时间
 }
 
 struct RoomUserPageResponse {
