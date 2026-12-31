@@ -15,6 +15,7 @@ struct UserAnchorApplyRequest {
     8: string avatar                                    // 主播头像
     9: optional i8 status                               // 状态
     10: string introduction                             // 主播简介
+    11: string flowNo                                   // 流程单号
     13: string remark                                   // 备注
     14: optional i8 isDelete                            // 删除标识 1：删除 0：未删除
     15: optional i64 createdBy                          // 创建人
@@ -35,6 +36,7 @@ struct UserAnchorApplyResponse {
     8: string avatar                                    // 主播头像
     9: optional i8 status                               // 状态
     10: string introduction                             // 主播简介
+    11: string flowNo                                   // 流程单号
     13: string remark                                   // 备注
     14: optional i8 isDelete                            // 删除标识 1：删除 0：未删除
     15: i64 createdBy                                   // 创建人
